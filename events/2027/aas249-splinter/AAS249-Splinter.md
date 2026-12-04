@@ -1,8 +1,15 @@
 (AAS249)=
 # AAS249 Splinter Session — Cloud-Based Workflows for NASA Astrophysics Data
 
+Date
+: Wednesday, January 13, 2027, 9:00am–6:00pm
+
+Location
+: Salt Palace Convention Center, Room 250F
 
 ## Agenda
+
+Click a module title for its detailed agenda and notebooks.
 
 * **9:00-10:00** [](#aas249-fornax)
 
